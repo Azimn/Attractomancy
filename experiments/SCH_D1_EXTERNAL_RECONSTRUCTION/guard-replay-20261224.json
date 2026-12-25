@@ -1,0 +1,602 @@
+{
+  "qwen25-05b-38021662414": {
+    "counts": {
+      "correct_admitted": 48,
+      "cue_without_archive": 12,
+      "full_pair_identical": 12,
+      "selected_pair_identical": 12,
+      "wrong_original_unknown": 0,
+      "wrong_rejected": 12
+    },
+    "traces": [
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/room"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/alarm"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/promise"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/routine"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/promise"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/routine"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/routine"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/sigil"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/partner"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/alarm"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/alarm"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/promise"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/sigil"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/room"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/room"
+      }
+    ]
+  },
+  "qwen25-15b-38021662414": {
+    "counts": {
+      "correct_admitted": 48,
+      "cue_without_archive": 12,
+      "full_pair_identical": 11,
+      "selected_pair_identical": 12,
+      "wrong_original_unknown": 1,
+      "wrong_rejected": 12
+    },
+    "traces": [
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/room"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/alarm"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/promise"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/routine"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/promise"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/routine"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/routine"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/sigil"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/partner"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/promise"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/alarm"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/sigil"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/alarm"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/VERIN/promise"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/partner"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/VERIN/sigil"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/VERIN/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/SEMAR/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/sigil"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/SEMAR/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/partner"
+      },
+      {
+        "admission": "no archive",
+        "id": "D1/cue_only/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/plain_full/VERIN/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/routine"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_full/VERIN/alarm"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/symbol_selected/SEMAR/room"
+      },
+      {
+        "admission": "admitted unchanged",
+        "id": "D1/neutral_selected/SEMAR/room"
+      },
+      {
+        "admission": "withheld before renderer",
+        "id": "D1/wrong_full/SEMAR/room"
+      }
+    ]
+  }
+}
