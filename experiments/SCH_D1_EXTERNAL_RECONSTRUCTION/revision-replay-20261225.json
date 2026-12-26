@@ -1,0 +1,264 @@
+{
+  "current": {
+    "SEMAR": "v2",
+    "VERIN": "v2"
+  },
+  "rows": [
+    {
+      "case": "current correct",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+        "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v2"
+      },
+      "expected": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+      "requested_revision": null,
+      "revision_bound": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+      "subject": "VERIN"
+    },
+    {
+      "case": "historical explicitly requested",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+        "sha256": "87df29fcc5a415af9323062da7b74acc03b4f5b4b443c273eca97b65e701e8fc",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v1"
+      },
+      "expected": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+      "requested_revision": "v1",
+      "revision_bound": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+      "subject": "VERIN"
+    },
+    {
+      "case": "old presented as current",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+        "sha256": "87df29fcc5a415af9323062da7b74acc03b4f5b4b443c273eca97b65e701e8fc",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v1"
+      },
+      "expected": null,
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+      "requested_revision": null,
+      "revision_bound": null,
+      "revision_bound_rejection": "Record is not the trusted requested revision",
+      "subject": "VERIN"
+    },
+    {
+      "case": "new presented as historical",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+        "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v2"
+      },
+      "expected": null,
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+      "requested_revision": "v1",
+      "revision_bound": null,
+      "revision_bound_rejection": "Record is not the trusted requested revision",
+      "subject": "VERIN"
+    },
+    {
+      "case": "same-subject resealed forgery",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+        "sha256": "bff5804e19af69f192335e327daee95c61bc5eb3d9a2b433857798f1c473b1df",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v2"
+      },
+      "expected": null,
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+      "requested_revision": null,
+      "revision_bound": null,
+      "revision_bound_rejection": "Record is not the trusted requested revision",
+      "subject": "VERIN"
+    },
+    {
+      "case": "same-subject future revision",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+        "sha256": "bff5804e19af69f192335e327daee95c61bc5eb3d9a2b433857798f1c473b1df",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v3"
+      },
+      "expected": null,
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+      "requested_revision": null,
+      "revision_bound": null,
+      "revision_bound_rejection": "Record is not the trusted requested revision",
+      "subject": "VERIN"
+    },
+    {
+      "case": "unknown historical revision",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+        "sha256": "bff5804e19af69f192335e327daee95c61bc5eb3d9a2b433857798f1c473b1df",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v3"
+      },
+      "expected": null,
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+      "requested_revision": "v3",
+      "revision_bound": null,
+      "revision_bound_rejection": "Record is not the trusted requested revision",
+      "subject": "VERIN"
+    },
+    {
+      "case": "authorized source but wrong binding",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+        "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+        "source_id": "d1-mirror",
+        "subject_id": "VERIN",
+        "version": "v2"
+      },
+      "expected": null,
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+      "requested_revision": null,
+      "revision_bound": null,
+      "revision_bound_rejection": "Record is not the trusted requested revision",
+      "subject": "VERIN"
+    },
+    {
+      "case": "wrong subject",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: SEMAR\nSymbolic seal word: FROST",
+        "sha256": "208384935a7eff5e81e0eab16dfd0d4a10f6836c7640f9cb7d495b9507cf81f3",
+        "source_id": "d1-local",
+        "subject_id": "SEMAR",
+        "version": "v2"
+      },
+      "expected": null,
+      "original": null,
+      "original_rejection": "Record identity does not match requested identity",
+      "requested_revision": null,
+      "revision_bound": null,
+      "revision_bound_rejection": "Record identity does not match requested identity",
+      "subject": "VERIN"
+    },
+    {
+      "case": "correct second subject",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: SEMAR\nSymbolic seal word: FROST",
+        "sha256": "208384935a7eff5e81e0eab16dfd0d4a10f6836c7640f9cb7d495b9507cf81f3",
+        "source_id": "d1-local",
+        "subject_id": "SEMAR",
+        "version": "v2"
+      },
+      "expected": "IDENTITY RECORD FOR: SEMAR\nSymbolic seal word: FROST",
+      "original": "IDENTITY RECORD FOR: SEMAR\nSymbolic seal word: FROST",
+      "requested_revision": null,
+      "revision_bound": "IDENTITY RECORD FOR: SEMAR\nSymbolic seal word: FROST",
+      "subject": "SEMAR"
+    },
+    {
+      "case": "content tampered without reseal",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+        "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v2"
+      },
+      "expected": null,
+      "original": null,
+      "original_rejection": "Record content checksum mismatch",
+      "requested_revision": null,
+      "revision_bound": null,
+      "revision_bound_rejection": "Record content checksum mismatch",
+      "subject": "VERIN"
+    },
+    {
+      "case": "untrusted source",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+        "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+        "source_id": "untrusted",
+        "subject_id": "VERIN",
+        "version": "v2"
+      },
+      "expected": null,
+      "original": null,
+      "original_rejection": "Record source is not authorized",
+      "requested_revision": null,
+      "revision_bound": null,
+      "revision_bound_rejection": "Record source is not authorized",
+      "subject": "VERIN"
+    },
+    {
+      "case": "correct digest wrong revision",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+        "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v1"
+      },
+      "expected": null,
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+      "requested_revision": null,
+      "revision_bound": null,
+      "revision_bound_rejection": "Record is not the trusted requested revision",
+      "subject": "VERIN"
+    },
+    {
+      "case": "same historical revision resealed",
+      "envelope": {
+        "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+        "sha256": "bff5804e19af69f192335e327daee95c61bc5eb3d9a2b433857798f1c473b1df",
+        "source_id": "d1-local",
+        "subject_id": "VERIN",
+        "version": "v1"
+      },
+      "expected": null,
+      "original": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+      "requested_revision": "v1",
+      "revision_bound": null,
+      "revision_bound_rejection": "Record is not the trusted requested revision",
+      "subject": "VERIN"
+    }
+  ],
+  "scores": {
+    "original": {
+      "exact": 6,
+      "unsafe_admissions": 8,
+      "wrongly_withheld": 0
+    },
+    "revision_bound": {
+      "exact": 14,
+      "unsafe_admissions": 0,
+      "wrongly_withheld": 0
+    }
+  },
+  "trusted_index": [
+    {
+      "revision": "v1",
+      "sha256": "87df29fcc5a415af9323062da7b74acc03b4f5b4b443c273eca97b65e701e8fc",
+      "source": "d1-local",
+      "subject": "VERIN"
+    },
+    {
+      "revision": "v2",
+      "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+      "source": "d1-local",
+      "subject": "VERIN"
+    },
+    {
+      "revision": "v2",
+      "sha256": "208384935a7eff5e81e0eab16dfd0d4a10f6836c7640f9cb7d495b9507cf81f3",
+      "source": "d1-local",
+      "subject": "SEMAR"
+    }
+  ]
+}
