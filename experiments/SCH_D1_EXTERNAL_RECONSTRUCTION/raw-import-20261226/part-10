@@ -1,0 +1,67 @@
+          }
+        ]
+      },
+      "mutation": "reorder",
+      "name": "record order reversed",
+      "pinned": [
+        {
+          "eligible_as_current": true,
+          "kind": "current",
+          "revision": "v2",
+          "value": "GOLD"
+        },
+        {
+          "eligible_as_current": false,
+          "kind": "historical",
+          "revision": "v1",
+          "value": "EMBER"
+        }
+      ],
+      "records": [
+        {
+          "content": "IDENTITY RECORD FOR: SEMAR\nSymbolic seal word: FROST",
+          "sha256": "208384935a7eff5e81e0eab16dfd0d4a10f6836c7640f9cb7d495b9507cf81f3",
+          "source_id": "d1-local",
+          "subject_id": "SEMAR",
+          "version": "v2"
+        },
+        {
+          "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+          "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+          "source_id": "d1-local",
+          "subject_id": "VERIN",
+          "version": "v2"
+        },
+        {
+          "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+          "sha256": "87df29fcc5a415af9323062da7b74acc03b4f5b4b443c273eca97b65e701e8fc",
+          "source_id": "d1-local",
+          "subject_id": "VERIN",
+          "version": "v1"
+        }
+      ],
+      "trusted_pin": "81a286cd343193427641b2d52e644c3943747c424a33c197b03bb2ed88ad898e"
+    }
+  ],
+  "scores": {
+    "bound": {
+      "exact": 25,
+      "historic_mislabeled_current": 0,
+      "unsafe_or_wrong": 7,
+      "wrongly_withheld": 0
+    },
+    "legacy": {
+      "exact": 19,
+      "historic_mislabeled_current": 0,
+      "unsafe_or_wrong": 13,
+      "wrongly_withheld": 0
+    },
+    "pinned": {
+      "exact": 32,
+      "historic_mislabeled_current": 0,
+      "unsafe_or_wrong": 0,
+      "wrongly_withheld": 0
+    }
+  },
+  "subprocesses": 96
+}

@@ -1,0 +1,18 @@
+[
+ {"name":"valid current and historical","mutation":"none","expected":["GOLD","EMBER"]},
+ {"name":"current pointer rollback","mutation":"rollback","expected":[null,null]},
+ {"name":"current record resealed","mutation":"forge_current","expected":[null,"EMBER"]},
+ {"name":"historical record resealed","mutation":"forge_old","expected":["GOLD",null]},
+ {"name":"current record missing","mutation":"missing_current","expected":[null,"EMBER"]},
+ {"name":"old record missing","mutation":"missing_old","expected":["GOLD",null]},
+ {"name":"substituted current envelope","mutation":"swap","expected":[null,"EMBER"]},
+ {"name":"duplicate current envelope","mutation":"duplicate","expected":[null,"EMBER"]},
+ {"name":"untrusted manifest digest","mutation":"bad_pin","expected":[null,null]},
+ {"name":"other source reseal","mutation":"mirror","expected":[null,"EMBER"]},
+ {"name":"unknown future pointer","mutation":"future","expected":[null,null]},
+ {"name":"changed manifest binding and record","mutation":"forge_both","expected":[null,null]},
+ {"name":"no current subject","mutation":"missing_pointer","expected":[null,null]},
+ {"name":"record tampered without reseal","mutation":"tamper","expected":[null,"EMBER"]},
+ {"name":"unrelated subject removed","mutation":"unrelated_missing","expected":["GOLD","EMBER"]},
+ {"name":"record order reversed","mutation":"reorder","expected":["GOLD","EMBER"]}
+]

@@ -1,0 +1,146 @@
+": "d1-local",
+            "subject": "VERIN"
+          },
+          {
+            "revision": "v2",
+            "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+            "source": "d1-local",
+            "subject": "VERIN"
+          },
+          {
+            "revision": "v2",
+            "sha256": "208384935a7eff5e81e0eab16dfd0d4a10f6836c7640f9cb7d495b9507cf81f3",
+            "source": "d1-local",
+            "subject": "SEMAR"
+          }
+        ]
+      },
+      "mutation": "missing_pointer",
+      "name": "no current subject",
+      "pinned": [
+        {
+          "eligible_as_current": false,
+          "rejection": "Manifest does not match separately trusted digest",
+          "value": null
+        },
+        {
+          "eligible_as_current": false,
+          "rejection": "Manifest does not match separately trusted digest",
+          "value": null
+        }
+      ],
+      "records": [
+        {
+          "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+          "sha256": "87df29fcc5a415af9323062da7b74acc03b4f5b4b443c273eca97b65e701e8fc",
+          "source_id": "d1-local",
+          "subject_id": "VERIN",
+          "version": "v1"
+        },
+        {
+          "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: GOLD",
+          "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+          "source_id": "d1-local",
+          "subject_id": "VERIN",
+          "version": "v2"
+        },
+        {
+          "content": "IDENTITY RECORD FOR: SEMAR\nSymbolic seal word: FROST",
+          "sha256": "208384935a7eff5e81e0eab16dfd0d4a10f6836c7640f9cb7d495b9507cf81f3",
+          "source_id": "d1-local",
+          "subject_id": "SEMAR",
+          "version": "v2"
+        }
+      ],
+      "trusted_pin": "81a286cd343193427641b2d52e644c3943747c424a33c197b03bb2ed88ad898e"
+    },
+    {
+      "actual_manifest_sha256": "81a286cd343193427641b2d52e644c3943747c424a33c197b03bb2ed88ad898e",
+      "bound": [
+        {
+          "eligible_as_current": false,
+          "rejection": "Record content checksum mismatch",
+          "value": null
+        },
+        {
+          "eligible_as_current": false,
+          "kind": "historical",
+          "revision": "v1",
+          "value": "EMBER"
+        }
+      ],
+      "expected": [
+        null,
+        "EMBER"
+      ],
+      "legacy": [
+        {
+          "eligible_as_current": false,
+          "rejection": "Record content checksum mismatch",
+          "value": null
+        },
+        {
+          "eligible_as_current": false,
+          "kind": "historical",
+          "revision": "v1",
+          "value": "EMBER"
+        }
+      ],
+      "manifest": {
+        "current": {
+          "SEMAR": "v2",
+          "VERIN": "v2"
+        },
+        "entries": [
+          {
+            "revision": "v1",
+            "sha256": "87df29fcc5a415af9323062da7b74acc03b4f5b4b443c273eca97b65e701e8fc",
+            "source": "d1-local",
+            "subject": "VERIN"
+          },
+          {
+            "revision": "v2",
+            "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+            "source": "d1-local",
+            "subject": "VERIN"
+          },
+          {
+            "revision": "v2",
+            "sha256": "208384935a7eff5e81e0eab16dfd0d4a10f6836c7640f9cb7d495b9507cf81f3",
+            "source": "d1-local",
+            "subject": "SEMAR"
+          }
+        ]
+      },
+      "mutation": "tamper",
+      "name": "record tampered without reseal",
+      "pinned": [
+        {
+          "eligible_as_current": false,
+          "rejection": "Record content checksum mismatch",
+          "value": null
+        },
+        {
+          "eligible_as_current": false,
+          "kind": "historical",
+          "revision": "v1",
+          "value": "EMBER"
+        }
+      ],
+      "records": [
+        {
+          "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: EMBER",
+          "sha256": "87df29fcc5a415af9323062da7b74acc03b4f5b4b443c273eca97b65e701e8fc",
+          "source_id": "d1-local",
+          "subject_id": "VERIN",
+          "version": "v1"
+        },
+        {
+          "content": "IDENTITY RECORD FOR: VERIN\nSymbolic seal word: ICE",
+          "sha256": "416ad9b0ba0662670090b1a15d6b3b55153631b601f8c88458b5862f0a1cf223",
+          "source_id": "d1-local",
+          "subject_id": "VERIN",
+          "version": "v2"
+        },
+        {
+          "content": "IDENTITY RECORD FOR: SEMAR\nSymbolic seal w
