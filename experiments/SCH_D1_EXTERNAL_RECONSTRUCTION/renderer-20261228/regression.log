@@ -1,0 +1,15 @@
+test_authorized_record (test_archive_guard.ArchiveGuardTests.test_authorized_record) ... ok
+test_injected_second_header_does_not_replace_first (test_archive_guard.ArchiveGuardTests.test_injected_second_header_does_not_replace_first) ... ok
+test_invalid_revision (test_archive_guard.ArchiveGuardTests.test_invalid_revision) ... ok
+test_invalid_sha (test_archive_guard.ArchiveGuardTests.test_invalid_sha) ... ok
+test_mismatched_embedded_header_even_with_new_checksum (test_archive_guard.ArchiveGuardTests.test_mismatched_embedded_header_even_with_new_checksum) ... ok
+test_modified_content_without_new_hash (test_archive_guard.ArchiveGuardTests.test_modified_content_without_new_hash) ... ok
+test_same_source_claim_can_still_be_forged (test_archive_guard.ArchiveGuardTests.test_same_source_claim_can_still_be_forged) ... ok
+test_subject_mismatch (test_archive_guard.ArchiveGuardTests.test_subject_mismatch) ... ok
+test_untrusted_source (test_archive_guard.ArchiveGuardTests.test_untrusted_source) ... ok
+test_untrusted_subject (test_archive_guard.ArchiveGuardTests.test_untrusted_subject) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
